@@ -1,0 +1,1146 @@
+/* http://meyerweb.com/eric/tools/css/reset/
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+/* リセットここから */
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+/* リセットここまで */
+/* ここから記述 */
+body {
+	font-family: "游ゴシック体", YuGothic, "游ゴシック", "Yu Gothic", "メイリオ", sans-serif;
+	font-weight: 500;
+	overflow-x: hidden;
+}
+
+.wrapper {
+	width: 1200px;
+	/*border: 1px solid #707070;*/
+	margin: auto;
+	display: flex;
+}
+/* 左カラムここから */
+.menu {
+	background: #000;
+	/*height: 100%;*/
+	width: 260px;
+	padding: 20px 0 0 40px;
+	box-shadow: 10px 0px 10px 4px rgba(0,0,0,0.1);
+}
+.menu_title {
+	font-family: "Pinyon Script";font-size: 28px;
+	font-size: 50px;
+	color: #fff;
+	position: fixed;
+}
+.menu_contents {
+	font-family: "Pinyon Script";font-size: 32px;
+	color: #fff;
+	display: block;
+	text-decoration: none;
+	margin-bottom: 30px;
+}
+.menu_box {
+  position: fixed;
+	margin-top: 150px;
+}
+.no2 {
+	margin-top: 80px;
+}
+.one_pra {
+	display: flex;
+height: 30px;
+line-height: 15px;
+margin-top: -12px;
+margin-bottom: 20px;
+}
+.bold {
+	font-weight: bold;
+}
+a.menu_contents span{
+    font-size: 12px;
+    font-family: ui-monospace;
+}
+/* 左カラムここまで */
+/* 右カラムここから */
+.main {
+	width: 860px;
+	margin-left: 40px;
+}
+/*タグの設定*/
+span.label_tag {
+    font-weight: 400;
+    font-size: 14px;
+    color: #000;
+    border: #000 solid 1px;
+    font-family: ui-sans-serif;
+    border-radius: 12px;
+    padding: 4px 6px;
+    margin-bottom: 8px;
+    margin-right: 8px;
+}
+.label_tag_box{
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+h2 {
+	font-family: "Pinyon Script";font-size: 80px;
+	color: #000;
+	margin-top: 20px;
+}
+h3 {
+	color: #000;
+	font-size: 32px;
+	margin-top: 50px;
+	margin-bottom: 10px;
+	font-family: "游ゴシック体", YuGothic, "游ゴシック", "Yu Gothic", "メイリオ", sans-serif;
+	font-weight: 500;
+    line-height: 1.6;
+}
+.menu_contents--wrapper {
+	display: flex;
+	justify-content: space-around;
+}
+.paragraph {
+	color: #000;
+	word-wrap:break-word;
+	font-size: 16px;
+	font-family: "游ゴシック体", YuGothic, "游ゴシック", "Yu Gothic", "メイリオ", sans-serif;
+	font-weight: 500;
+	line-height: 1.6;
+}
+.imges {
+	margin-left: 40px;
+}
+.sp_images {
+	position: relative;
+  top: -100px;
+  left: 180px;
+}
+.more {
+	font-family: "Pinyon Script";font-size: 18px;
+	color: #fff;
+	background: #000;
+	width: 200px;
+	height: 50px;
+	border-radius: 4px;
+	font-size: 40px;
+  text-align: center;
+  margin: 100px auto 50px;
+	box-shadow: 2px 2px 4px #000;
+}
+.tool {
+	color: #000;
+	margin-top: 50px;
+	font-family: "游ゴシック体", YuGothic, "游ゴシック", "Yu Gothic", "メイリオ", sans-serif;
+}
+.tool_title {
+	font-size: 20px;
+	margin-bottom: 20px;
+
+}
+.tool_contents {
+	font-size: 16px;
+	line-height: 1.6;
+}
+.company_name {
+	font-family: "游ゴシック体", YuGothic, "游ゴシック", "Yu Gothic", "メイリオ", sans-serif;
+	color: #000;
+	font-size: 14px;
+	margin-bottom: 40px;
+	text-decoration: none;
+	line-height: 1.2;
+}
+.company_name span {
+	font-size: 12px;
+	display: block;
+	margin-bottom: 40px;
+	color: blue;
+}
+hr.separator {
+	margin-top: 100px;
+	border: 1px dashed;
+	color: #d6d6d6;
+	/*border-bottom: 1px solid;*/
+}
+.basic, .memory_note {
+	font-size: 12px;
+	color: red;
+	margin-top: 20px;
+}
+a.docan {
+	text-decoration: none;
+}
+a.ux_link {
+	display: block;
+	width: 200px;
+	margin-top: 50px;
+	font-size: 14px;
+	text-align: center;
+	color: #fff;
+	background:#000;
+	box-shadow: 10px 10px 10px rgba(0,0,0,0.1);
+	padding: 10px 0px;
+	border: 1px solid #000;
+	text-decoration: none;
+	font-family: "游ゴシック体", YuGothic, "游ゴシック", "Yu Gothic", "メイリオ", sans-serif;
+}
+.sp5 {
+	display: block;
+	margin-left: 40px;
+}
+.pc6 img{
+    width: 286px;
+}
+/* ここからcollection.html */
+
+
+/*Collection写真部分背景画像*/
+.collection_contents {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-around;
+	margin-top: 50px;
+	margin-bottom: 50px;
+}
+.detail_text {
+	line-height: 1.6;
+	margin-top: 20px;
+
+}
+.detail_text span{
+	font-size: 12px;
+	color: red;
+}
+a.bg-scale {
+position: relative;
+    width: 300px;
+    border: 1px solid #CCC;
+    background-color: #F2F2F2;
+    padding: 2em;
+}
+
+a.bg-scale {
+position:relative;
+}
+
+a.bg-scale::before {
+content: "";
+position: absolute;
+top: -1px;
+left: -1px;
+right: -1px;
+bottom: -1px;
+}
+
+/* ここから0 */
+.bg-scale0 {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    border-top: solid 1px #596456;
+    border-bottom: solid 1px #596456;
+    text-shadow: 0 0 12px #7b7a35;
+    /*padding: 60px 0;*/
+		width: 350px;
+		height: 300px;
+		margin-bottom: 20px;
+
+}
+.bg-scale0:after {
+    position: absolute;
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    background: url(img/image0.png) no-repeat center center;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -ms-background-size: cover;
+    background-size: cover;
+    -webkit-transition: all .3s ease-out;
+    -moz-transition: all .3s ease-out;
+    -ms-transition: all .3s ease-out;
+    transition: all .3s ease-out;
+}
+.bg-scale0:hover:after {
+    opacity: .8;
+    -moz-transform: scale(1.2);
+    -webkit-transform: scale(1.2);
+    -ms-transform: scale(1.2);
+    transform: scale(1.2);
+}
+.bg-scale0 .inner {
+    z-index: 1;
+    position: relative;
+		top: 120px;
+
+}
+.bg-scale0--title {
+	color: #fff;
+	font-weight: bold;
+	text-decoration: none;
+	margin-bottom: 20px;
+	line-height: 1.6;
+}
+.btn-more {
+	color: #fff;
+	text-decoration: none;
+	position: relative;
+	top: 20px;
+}
+/* ここまで0 */
+
+
+/* ここから1 */
+.bg-scale1 {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    border-top: solid 1px #596456;
+    border-bottom: solid 1px #596456;
+    text-shadow: 0 0 12px #7b7a35;
+    /*padding: 60px 0;*/
+		width: 350px;
+		height: 300px;
+		margin-bottom: 20px;
+
+}
+.bg-scale1:after {
+    position: absolute;
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    background: url(img/image1.png) no-repeat center center;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -ms-background-size: cover;
+    background-size: cover;
+    -webkit-transition: all .3s ease-out;
+    -moz-transition: all .3s ease-out;
+    -ms-transition: all .3s ease-out;
+    transition: all .3s ease-out;
+}
+.bg-scale1:hover:after {
+    opacity: .8;
+    -moz-transform: scale(1.2);
+    -webkit-transform: scale(1.2);
+    -ms-transform: scale(1.2);
+    transform: scale(1.2);
+}
+.bg-scale1 .inner {
+    z-index: 1;
+    position: relative;
+		top: 120px;
+
+}
+.bg-scale1--title {
+	color: #fff;
+	font-weight: bold;
+	text-decoration: none;
+	margin-bottom: 20px;
+	line-height: 1.6;
+}
+.btn-more {
+	color: #fff;
+	text-decoration: none;
+	position: relative;
+	top: 20px;
+}
+/* ここまで1 */
+/* ここから２ */
+.bg-scale2 {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    border-top: solid 1px #596456;
+    border-bottom: solid 1px #596456;
+    text-shadow: 0 0 12px #7b7a35;
+    /*padding: 60px 0;*/
+		width: 350px;
+		height: 300px;
+		margin-bottom: 20px;
+
+}
+.bg-scale2:after {
+    position: absolute;
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    background: url(img/image2.png) no-repeat center center;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -ms-background-size: cover;
+    background-size: cover;
+    -webkit-transition: all .3s ease-out;
+    -moz-transition: all .3s ease-out;
+    -ms-transition: all .3s ease-out;
+    transition: all .3s ease-out;
+}
+.bg-scale2:hover:after {
+    opacity: .8;
+    -moz-transform: scale(1.2);
+    -webkit-transform: scale(1.2);
+    -ms-transform: scale(1.2);
+    transform: scale(1.2);
+}
+.bg-scale2 .inner {
+    z-index: 1;
+    position: relative;
+		top: 130px;
+
+}
+.bg-scale2--title {
+	color: #fff;
+	font-weight: bold;
+	text-decoration: none;
+}
+.btn-more {
+	color: #fff;
+	text-decoration: none;
+}
+/*ここまで２*/
+/* ここから3 */
+.bg-scale3 {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    border-top: solid 1px #596456;
+    border-bottom: solid 1px #596456;
+    text-shadow: 0 0 12px #7b7a35;
+    /*padding: 60px 0;*/
+		width: 350px;
+		height: 300px;
+		margin-bottom: 20px;
+
+}
+.bg-scale3:after {
+    position: absolute;
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    background: url(img/image3.png) no-repeat center center;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -ms-background-size: cover;
+    background-size: cover;
+    -webkit-transition: all .3s ease-out;
+    -moz-transition: all .3s ease-out;
+    -ms-transition: all .3s ease-out;
+    transition: all .3s ease-out;
+}
+.bg-scale3:hover:after {
+    opacity: .8;
+    -moz-transform: scale(1.2);
+    -webkit-transform: scale(1.2);
+    -ms-transform: scale(1.2);
+    transform: scale(1.2);
+}
+.bg-scale3 .inner {
+    z-index: 1;
+    position: relative;
+		top: 130px;
+
+}
+.bg-scale3--title {
+	color: #fff;
+	text-decoration: none;
+	font-weight: bold;
+	line-height: 1.6;
+}
+.btn-more {
+	color: #fff;
+	text-decoration: none;
+}
+/*ここまで3*/
+/* ここから4 */
+.bg-scale4 {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    border-top: solid 1px #596456;
+    border-bottom: solid 1px #596456;
+    text-shadow: 0 0 12px #7b7a35;
+    /*padding: 60px 0;*/
+		width: 350px;
+		height: 300px;
+		margin-bottom: 20px;
+
+}
+.bg-scale4:after {
+    position: absolute;
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    background: url(img/image4.png) no-repeat center center;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -ms-background-size: cover;
+    background-size: cover;
+    -webkit-transition: all .3s ease-out;
+    -moz-transition: all .3s ease-out;
+    -ms-transition: all .3s ease-out;
+    transition: all .3s ease-out;
+}
+.bg-scale4:hover:after {
+    opacity: .8;
+    -moz-transform: scale(1.2);
+    -webkit-transform: scale(1.2);
+    -ms-transform: scale(1.2);
+    transform: scale(1.2);
+}
+.bg-scale4 .inner {
+    z-index: 1;
+    position: relative;
+		top: 130px;
+
+}
+.bg-scale4--title {
+	color: #fff;
+	text-decoration: none;
+	font-weight: bold;
+}
+.btn-more {
+	color: #fff;
+	text-decoration: none;
+}
+/*ここまで4*/
+/* ここから5 */
+.bg-scale5 {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    border-top: solid 1px #596456;
+    border-bottom: solid 1px #596456;
+    text-shadow: 0 0 12px #7b7a35;
+    /*padding: 60px 0;*/
+		width: 350px;
+		height: 300px;
+		margin-bottom: 20px;
+
+}
+.bg-scale5:after {
+    position: absolute;
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    background: url(img/image5.png) no-repeat center center;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -ms-background-size: cover;
+    background-size: cover;
+    -webkit-transition: all .3s ease-out;
+    -moz-transition: all .3s ease-out;
+    -ms-transition: all .3s ease-out;
+    transition: all .3s ease-out;
+}
+.bg-scale5:hover:after {
+    opacity: .8;
+    -moz-transform: scale(1.2);
+    -webkit-transform: scale(1.2);
+    -ms-transform: scale(1.2);
+    transform: scale(1.2);
+}
+.bg-scale5 .inner {
+    z-index: 1;
+    position: relative;
+		top: 130px;
+
+}
+.bg-scale5--title {
+	color: #fff;
+	text-decoration: none;
+	font-weight: bold;
+}
+.btn-more {
+	color: #fff;
+	text-decoration: none;
+}
+/*ここまで5*/
+/* ここから6 */
+.bg-scale6 {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    border-top: solid 1px #596456;
+    border-bottom: solid 1px #596456;
+    text-shadow: 0 0 12px #7b7a35;
+    /*padding: 60px 0;*/
+		width: 350px;
+		height: 300px;
+		margin-bottom: 20px;
+
+}
+.bg-scale6:after {
+    position: absolute;
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    background: url(img/image6.png) no-repeat center center;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -ms-background-size: cover;
+    background-size: cover;
+    -webkit-transition: all .3s ease-out;
+    -moz-transition: all .3s ease-out;
+    -ms-transition: all .3s ease-out;
+    transition: all .3s ease-out;
+}
+.bg-scale6:hover:after {
+    opacity: .8;
+    -moz-transform: scale(1.2);
+    -webkit-transform: scale(1.2);
+    -ms-transform: scale(1.2);
+    transform: scale(1.2);
+}
+.bg-scale6 .inner {
+    z-index: 1;
+    position: relative;
+		top: 130px;
+
+}
+.bg-scale6--title {
+	color: #fff;
+	text-decoration: none;
+	font-weight: bold;
+}
+.btn-more {
+	color: #fff;
+	text-decoration: none;
+}
+/*ここまで6*/
+/* ここから７ */
+.bg-scale7 {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    border-top: solid 1px #596456;
+    border-bottom: solid 1px #596456;
+    text-shadow: 0 0 12px #7b7a35;
+    /*padding: 60px 0;*/
+		width: 350px;
+		height: 300px;
+		margin-bottom: 20px;
+
+}
+.bg-scale7:after {
+    position: absolute;
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    background: url(img/image7.png) no-repeat center center;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -ms-background-size: cover;
+    background-size: cover;
+    -webkit-transition: all .3s ease-out;
+    -moz-transition: all .3s ease-out;
+    -ms-transition: all .3s ease-out;
+    transition: all .3s ease-out;
+}
+.bg-scale7:hover:after {
+    opacity: .8;
+    -moz-transform: scale(1.2);
+    -webkit-transform: scale(1.2);
+    -ms-transform: scale(1.2);
+    transform: scale(1.2);
+}
+.bg-scale7 .inner {
+    z-index: 1;
+    position: relative;
+		top: 130px;
+
+}
+.bg-scale7--title{
+	color: #fff;
+	text-decoration: none;
+	line-height: 1.6;
+	font-weight: bold;
+
+}
+ .btn-more {
+	 color: #fff;
+	 text-decoration: none;
+ }
+/*ここまで7*/
+/* ここから8 */
+.bg-scale8 {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    border-top: solid 1px #596456;
+    border-bottom: solid 1px #596456;
+    text-shadow: 0 0 12px #7b7a35;
+    /*padding: 60px 0;*/
+		width: 350px;
+		height: 300px;
+		margin-bottom: 20px;
+
+}
+.bg-scale8:after {
+    position: absolute;
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    background: url(img/image8.png) no-repeat center center;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -ms-background-size: cover;
+    background-size: cover;
+    -webkit-transition: all .3s ease-out;
+    -moz-transition: all .3s ease-out;
+    -ms-transition: all .3s ease-out;
+    transition: all .3s ease-out;
+}
+.bg-scale8:hover:after {
+    opacity: .8;
+    -moz-transform: scale(1.2);
+    -webkit-transform: scale(1.2);
+    -ms-transform: scale(1.2);
+    transform: scale(1.2);
+}
+.bg-scale8 .inner {
+    z-index: 1;
+    position: relative;
+		top: 130px;
+
+}
+.bg-scale8--title{
+	color: #fff;
+	text-decoration: none;
+	line-height: 1.6;
+	font-weight: bold;
+
+}
+ .btn-more {
+	 color: #fff;
+	 text-decoration: none;
+ }
+/*ここまで８*/
+
+/* ここから9 */
+.bg-scale9 {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    border-top: solid 1px #596456;
+    border-bottom: solid 1px #596456;
+    text-shadow: 0 0 12px #7b7a35;
+    /*padding: 60px 0;*/
+		width: 350px;
+		height: 300px;
+		margin-bottom: 20px;
+
+}
+.bg-scale9:after {
+    position: absolute;
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    background: url(img/image9.png) no-repeat center center;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -ms-background-size: cover;
+    background-size: cover;
+    -webkit-transition: all .3s ease-out;
+    -moz-transition: all .3s ease-out;
+    -ms-transition: all .3s ease-out;
+    transition: all .3s ease-out;
+}
+.bg-scale9:hover:after {
+    opacity: .8;
+    -moz-transform: scale(1.2);
+    -webkit-transform: scale(1.2);
+    -ms-transform: scale(1.2);
+    transform: scale(1.2);
+}
+.bg-scale9 .inner {
+    z-index: 1;
+    position: relative;
+		top: 130px;
+
+}
+.bg-scale9--title{
+	color: #fff;
+	text-decoration: none;
+	line-height: 1.6;
+	font-weight: bold;
+
+}
+ .btn-more {
+	 color: #fff;
+	 text-decoration: none;
+ }
+/*ここまで９*/
+
+/* ここから10 */
+.bg-scale10 {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    border-top: solid 1px #596456;
+    border-bottom: solid 1px #596456;
+    text-shadow: 0 0 12px #7b7a35;
+    /*padding: 60px 0;*/
+		width: 350px;
+		height: 300px;
+		margin-bottom: 20px;
+}
+.bg-scale10:after {
+    position: absolute;
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    background: url(img/image10.png) no-repeat center center;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -ms-background-size: cover;
+    background-size: cover;
+    -webkit-transition: all .3s ease-out;
+    -moz-transition: all .3s ease-out;
+    -ms-transition: all .3s ease-out;
+    transition: all .3s ease-out;
+}
+.bg-scale10:hover:after {
+    opacity: .8;
+    -moz-transform: scale(1.2);
+    -webkit-transform: scale(1.2);
+    -ms-transform: scale(1.2);
+    transform: scale(1.2);
+}
+.bg-scale10 .inner {
+    z-index: 1;
+    position: relative;
+		top: 130px;
+
+}
+.bg-scale10--title{
+	color: #fff;
+	text-decoration: none;
+	line-height: 1.6;
+	font-weight: bold;
+}
+ .btn-more {
+	 color: #fff;
+	 text-decoration: none;
+ }
+/*ここまで10*/
+
+/* ここから11 */
+.bg-scale11 {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    border-top: solid 1px #596456;
+    border-bottom: solid 1px #596456;
+    text-shadow: 0 0 12px #7b7a35;
+    /*padding: 60px 0;*/
+		width: 350px;
+		height: 300px;
+		margin-bottom: 20px;
+}
+
+.bg-scale11:after {
+    position: absolute;
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    background: url(img/image11.png) no-repeat center center;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -ms-background-size: cover;
+    background-size: cover;
+    -webkit-transition: all .3s ease-out;
+    -moz-transition: all .3s ease-out;
+    -ms-transition: all .3s ease-out;
+    transition: all .3s ease-out;
+}
+.bg-scale11:hover:after {
+    opacity: .8;
+    -moz-transform: scale(1.2);
+    -webkit-transform: scale(1.2);
+    -ms-transform: scale(1.2);
+    transform: scale(1.2);
+}
+.bg-scale11 .inner {
+    z-index: 1;
+    position: relative;
+		top: 130px;
+
+}
+.bg-scale11--title{
+	color: #fff;
+	text-decoration: none;
+	line-height: 1.6;
+	font-weight: bold;
+}
+
+/*ここまで11*/
+
+/* ここから12 */
+.bg-scale12 {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    border-top: solid 1px #596456;
+    border-bottom: solid 1px #596456;
+    text-shadow: 0 0 12px #7b7a35;
+    /*padding: 60px 0;*/
+		width: 350px;
+		height: 300px;
+		margin-bottom: 20px;
+}
+
+.bg-scale12:after {
+    position: absolute;
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    background: url(img/sokyu_lp.png) no-repeat center center;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -ms-background-size: cover;
+    background-size: cover;
+    -webkit-transition: all .3s ease-out;
+    -moz-transition: all .3s ease-out;
+    -ms-transition: all .3s ease-out;
+    transition: all .3s ease-out;
+}
+.bg-scale12:hover:after {
+    opacity: .8;
+    -moz-transform: scale(1.2);
+    -webkit-transform: scale(1.2);
+    -ms-transform: scale(1.2);
+    transform: scale(1.2);
+}
+.bg-scale12 .inner {
+    z-index: 1;
+    position: relative;
+		top: 130px;
+
+}
+.bg-scale12--title{
+	color: #fff;
+	text-decoration: none;
+	line-height: 1.6;
+	font-weight: bold;
+}
+
+/*ここまで12*/
+/* ここから13 */
+.bg-scale13 {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    border-top: solid 1px #596456;
+    border-bottom: solid 1px #596456;
+    text-shadow: 0 0 12px #7b7a35;
+    /*padding: 60px 0;*/
+		width: 350px;
+		height: 300px;
+		margin-bottom: 20px;
+}
+
+.bg-scale13:after {
+    position: absolute;
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    background: url(img/line_lp.png) no-repeat center center;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -ms-background-size: cover;
+    background-size: cover;
+    -webkit-transition: all .3s ease-out;
+    -moz-transition: all .3s ease-out;
+    -ms-transition: all .3s ease-out;
+    transition: all .3s ease-out;
+}
+.bg-scale13:hover:after {
+    opacity: .8;
+    -moz-transform: scale(1.2);
+    -webkit-transform: scale(1.2);
+    -ms-transform: scale(1.2);
+    transform: scale(1.2);
+}
+.bg-scale13 .inner {
+    z-index: 1;
+    position: relative;
+		top: 130px;
+
+}
+.bg-scale13--title{
+	color: #fff;
+	text-decoration: none;
+	line-height: 1.6;
+	font-weight: bold;
+}
+
+/*ここまで13*/
+
+
+
+/*** ここからskill **********************************************************/
+.skill_wrapper {
+	line-height: 2;
+	font-family: "游ゴシック体", YuGothic, "游ゴシック", "Yu Gothic", "メイリオ", sans-serif;
+	margin-top: 50px;
+}
+.skill_pragraph {
+	font-size: 20px;
+	margin-bottom: 10px;
+	background: #eee;
+	padding-top: 5px;
+	padding-bottom: 5px;
+}
+.ma_dir {
+	display: flex;
+	flex-flow: column;
+	flex-wrap: wrap;
+}
+.skill_pragraph_contents {
+	margin-top: 20px;
+}
+.skill_pragraph_title {
+	font-weight: bold;
+}
+.skill_pragraph_maintitle {
+	font-size: 20px;
+	font-weight: bold;
+}
+.ma_dir li {
+	margin-right: 10px;
+}
+.ma_dir2 {
+	margin-top: 20px;
+}
+.ma_dir3 {
+	margin-left: 100px;
+}
+.ma_dir4 {
+	margin-left: 60px;
+}
+.ma_box {
+	display: flex;
+	justify-content: flex-start;
+	margin-left: 20px;
+	margin-top: 20px;
+
+}
+.f_16 {
+	font-size: 16px !important;
+}
+.margin-bottom {
+	margin-bottom: 50px;
+}
+
+/* 右カラムここまで */
+
+/*ここからcase_studies*/
+.flex_wrap{
+    display: flex;
+    flex-flow: column;
+}
+.case_img img{
+    width:860px;
+}
+.work_area {
+    color: #333;
+    font-size: 16px;
+    font-family: ui-monospace;
+    width: 400px;
+}
+.work_area_contents {
+    line-height: 1.6;
+    margin-top: 20px;
+}
+
+.work_area p {
+    background: #eee;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 4px 12px;
+}
+
+a.all_link {
+    color: blue;
+    font-size: 16px;
+    text-align: center;
+    display: block;
+    margin-top: 20px;
+}
+p.case_600img img {
+    width: 600px;
+}
+
